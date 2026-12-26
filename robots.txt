@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://patrykvel.github.io/sitemap.xml
+Sitemap: https://patrykvel.github.io/Elegoo-Saturn4Ultra-Mars5Ultra-CFW/sitemap.xml
